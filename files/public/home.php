@@ -39,7 +39,7 @@
                 <h1>Novas Cartas todos os dias</h1>
                 <p>(esse website é meramente demonstrativo)</p>
 
-                <img src="../assets/banner.svg" class="img-banner" alt="...">
+                <img src="../assets/banner.svg" class="img-banner" alt="Uma coruja correio, marrom voando por uma região montanhosa">
             </section>
             <hr>
             <section>
@@ -48,12 +48,12 @@
                     <div class="row d-flex justify-content-center p-2">
                         <div class="card d-flex flex-column flex-md-row letter-sides" style="max-width: 540px;">
                             <img src="../assets/selo.jpg" class="card-img-start d-none d-md-block w-25 object-fit-cover"
-                                alt="...">
+                                alt="Selo de cera vermelho-escuro em relevo com desenho de rosa e folhas.">
                             <div class="card-body letter-body">
                                 <h4 class="card-title">O lobo da Artesã</h4>
                                 <p class="card-text">Meu caro lobo... te dedico essa carta, de sua Artesã...</p>
-                                <a href="letter.php"><img src="../assets/Selo-btn.svg" class="rounded-circle float-end"
-                                        alt="..."></a>
+                                <a href="letter.php" aria-label="Abrir página da carta"><img src="../assets/Selo-btn.svg" class="rounded-circle float-end"
+                                        alt="Selo de cera vermelho-escuro em relevo com desenho de um R."></a>
                                 <p class="card-text"><small>publicado 30/11/2026</small>
                                 </p>
                             </div>
@@ -63,12 +63,12 @@
                     <div class="row d-flex justify-content-center p-2">
                         <div class="card d-flex flex-column flex-md-row letter-sides" style="max-width: 540px;">
                             <img src="../assets/selo.jpg" class="card-img-start d-none d-md-block w-25 object-fit-cover"
-                                alt="...">
+                                alt="Selo de cera vermelho-escuro em relevo com desenho de rosa e folhas.">
                             <div class="card-body letter-body">
                                 <h4 class="card-title">O legado que recebi</h4>
                                 <p class="card-text">Desculpe mas eu já escolhi... para minha mãe de sua Artesã</p>
-                                <a href="#"><img src="../assets/Selo-btn.svg" class="rounded-circle float-end"
-                                        alt="..."></a>
+                                <a href="#" aria-label="não funcional"><img src="../assets/Selo-btn.svg" class="rounded-circle float-end"
+                                        alt="Selo de cera vermelho-escuro em relevo com desenho de um R."></a>
                                 <p class="card-text"><small>publicado ../../..</small>
                                 </p>
                             </div>
@@ -78,12 +78,12 @@
                     <div class="row d-flex justify-content-center p-2">
                         <div class="card d-flex flex-column flex-md-row letter-sides" style="max-width: 540px;">
                             <img src="../assets/selo.jpg" class="card-img-start d-none d-md-block w-25 object-fit-cover"
-                                alt="...">
+                                alt="Selo de cera vermelho-escuro em relevo com desenho de rosa e folhas.">
                             <div class="card-body letter-body">
                                 <h4 class="card-title">Esse é o meu adeus</h4>
                                 <p class="card-text">Da Artesã para quem encontrar essa carta...</p>
-                                <a href="#"><img src="../assets/Selo-btn.svg" class="rounded-circle float-end"
-                                        alt="..."></a>
+                                <a href="#" aria-label="não funcional"><img src="../assets/Selo-btn.svg" class="rounded-circle float-end"
+                                        alt="Selo de cera vermelho-escuro em relevo com desenho de um R."></a>
                                 <p class="card-text"><small>publicado ../../..</small>
                                 </p>
                             </div>
