@@ -1,0 +1,79 @@
+// Paleta Acervo de Cartas
+$cor-fundo-papel: #EAD5B7;
+$cor-card-translúcido: rgba(252, 246, 232, 0.75);
+$cor-header-footer: #3B2314;
+$cor-texto-tinta: #24170E;
+$cor-texto-suave: #6E472B;
+$cor-borda-ornamento: #7A421D;
+$cor-lacre-cera: #8B2626;
+$cor-lacre-hover: #691B1B;
+$cor-creme-claro: #F7EEDB;
+$cor-dourado-suave: #D9B36C;
+
+.navbar-brand {
+  color: #EAD5B7;
+  &:hover {
+    color: #EAD5B7;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $cor-lacre-cera;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  &:visited {
+    color: darken(#EAD5B7, 10%);
+  }
+}
+
+.btn-lacre {
+  background-color: $cor-lacre-cera;
+  color: $cor-creme-claro;
+  border: 1px solid $cor-lacre-hover;
+
+  &:hover {
+    background-color: $cor-lacre-hover;
+  }
+}
+
+.link-acervo{
+  color: $cor-texto-suave;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+
+  &:hover {
+    color: $cor-lacre-cera;
+    text-decoration-color: $cor-lacre-cera;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $cor-lacre-cera;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  &:visited {
+    color: darken($cor-texto-suave, 10%);
+  }
+}
+
+.link-acervo-claro {
+  color: $cor-creme-claro !important;
+  text-decoration:none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+
+  &:hover {
+    color: #D9B36C !important;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #D9B36C !important;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  &:visited {
+    color: darken(#D9B36C, 10%) !important;
+  }
+}

@@ -1,0 +1,115 @@
+.navbar-brand {
+  color: #EAD5B7;
+}
+.navbar-brand:hover {
+  color: #EAD5B7;
+}
+.navbar-brand:focus-visible {
+  outline: 2px solid #8B2626;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.navbar-brand:visited {
+  color: rgb(222.4838709677, 189.9677419355, 143.5161290323);
+}
+
+.btn-lacre {
+  background-color: #8B2626;
+  color: #F7EEDB;
+  border: 1px solid #691B1B;
+}
+.btn-lacre:hover {
+  background-color: #691B1B;
+}
+
+.link-acervo {
+  color: #6E472B;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+.link-acervo:hover {
+  color: #8B2626;
+  text-decoration-color: #8B2626;
+}
+.link-acervo:focus-visible {
+  outline: 2px solid #8B2626;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.link-acervo:visited {
+  color: rgb(73.3333333333, 47.3333333333, 28.6666666667);
+}
+
+.link-acervo-claro {
+  color: #F7EEDB !important;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+.link-acervo-claro:hover {
+  color: #D9B36C !important;
+}
+.link-acervo-claro:focus-visible {
+  outline: 2px solid #D9B36C !important;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.link-acervo-claro:visited {
+  color: rgb(206.5243243243, 158.0486486486, 67.4756756757) !important;
+}
+
+.img-banner {
+  width: 350px;
+}
+
+@media (min-width: 768px) {
+  .img-banner {
+    width: 650px;
+  }
+}
+@media (min-width: 990px) {
+  .img-banner {
+    width: 800px;
+  }
+}
+@media (min-width: 1020px) {
+  .img-banner {
+    width: 900px;
+  }
+}
+body {
+  background-image: url("../../assets/background.jpg");
+}
+
+main {
+  background-color: #EAD5B7;
+  color: #24170E;
+  min-height: 100vh;
+}
+
+header, footer {
+  background-color: #3B2314;
+  color: #F7EEDB;
+  border-bottom: 3px solid #7A421D;
+  padding: 10px;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  color: #24170E;
+}
+
+p {
+  text-indent: 2em; /* ou valores como 30px, 5% */
+}
+
+hr {
+  background-color: #691B1B;
+  height: 3px;
+}
+
+.letter-body {
+  background-color: rgb(228.2419354839, 201.4838709677, 163.2580645161);
+}
+
+.letter-sides {
+  background-color: #691B1B;
+}

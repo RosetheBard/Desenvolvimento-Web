@@ -1,0 +1,21 @@
+.img-banner {
+    width: 350px;
+}
+
+@media (min-width: 768px) {
+    .img-banner{
+        width: 650px;
+    }
+}
+
+@media (min-width: 990px){
+    .img-banner{
+        width: 800px;
+    }
+}
+
+@media (min-width: 1020px){
+    .img-banner{
+        width: 900px;
+    }
+}

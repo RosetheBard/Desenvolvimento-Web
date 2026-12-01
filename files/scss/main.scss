@@ -1,0 +1,53 @@
+@use 'btns';
+@use 'imagens';
+
+// Paleta Acervo de Cartas
+$cor-fundo-papel: #EAD5B7;
+$cor-card-translúcido: rgba(252, 246, 232, 0.75);
+$cor-header-footer: #3B2314;
+$cor-texto-tinta: #24170E;
+$cor-texto-suave: #6E472B;
+$cor-borda-ornamento: #7A421D;
+$cor-lacre-cera: #8B2626;
+$cor-lacre-hover: #691B1B;
+$cor-creme-claro: #F7EEDB;
+$cor-dourado-suave: #D9B36C;
+
+
+body {
+    background-image: url("../../assets/background.jpg");
+}
+
+main {
+  background-color: $cor-fundo-papel;
+  color: $cor-texto-tinta;
+  min-height: 100vh;
+}
+
+header, footer {
+  background-color: $cor-header-footer;
+  color: $cor-creme-claro;
+  border-bottom: 3px solid $cor-borda-ornamento;
+  padding: 10px;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  color: $cor-texto-tinta;
+}
+
+p {
+    text-indent: 2em; /* ou valores como 30px, 5% */
+  }
+
+hr {
+  background-color: #691B1B;
+  height: 3px;
+}
+
+.letter-body{
+  background-color: darken($color: $cor-fundo-papel, $amount: 5%);
+}
+
+.letter-sides {
+  background-color: #691B1B;
+}
